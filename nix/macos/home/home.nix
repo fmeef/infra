@@ -84,6 +84,7 @@
     unstable.tor
     unstable.torsocks
     master.ollama
+    master.claude-code
     ripgrep
     cmake
     pkg-config
