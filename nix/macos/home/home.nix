@@ -69,7 +69,7 @@
                     ];
               };
     in with stable; [
-    unstable.zed-editor
+    master.zed-editor
     nil
     nixd
     esptool
