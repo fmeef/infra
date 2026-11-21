@@ -20,6 +20,7 @@
   # Create /etc/zshrc that loads the nix-darwin environment.
   programs.fish.enable = true;
 
+
   environment.systemPackages = [ ];
 
   nix.extraOptions = ''

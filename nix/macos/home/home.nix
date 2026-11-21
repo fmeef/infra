@@ -4,6 +4,7 @@
   home.stateVersion = "25.11";
   targets.darwin.copyApps.enable = false;
   targets.darwin.linkApps.enable = true;
+  
   home.packages = let
                   pname = "catnip";
                   version = "v3.3.1.0";
@@ -100,8 +101,12 @@
     socat
     automake
     autoconf
+    git-lfs
+    jdk21
     libtool
     cocoapods
+    unstable.qt6full
+    master.curl
     android-tools
     rsync
     unstable.nmap 
