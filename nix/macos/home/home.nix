@@ -80,7 +80,7 @@
     helix
     gdb
     taskwarrior3
-    unstable.yt-dlp
+    master.yt-dlp
     unstable.mpv
     unstable.tor
     unstable.torsocks
@@ -105,7 +105,7 @@
     jdk21
     libtool
     cocoapods
-    unstable.qt6full
+    unstable.qt6.full
     master.curl
     android-tools
     rsync
