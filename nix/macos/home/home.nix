@@ -105,7 +105,6 @@
     jdk21
     libtool
     cocoapods
-    unstable.qt6.full
     master.curl
     android-tools
     rsync
