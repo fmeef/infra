@@ -100,6 +100,7 @@
     meson
     socat
     automake
+    uv
     autoconf
     git-lfs
     jdk21
